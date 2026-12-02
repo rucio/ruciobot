@@ -4,7 +4,7 @@ RucioBot is a GitHub App that automates routine pull request maintenance for the
 
 The bot authenticates as a GitHub App and interacts with the GitHub API through [PyGithub](https://pygithub.readthedocs.io). It inspects open pull requests, applies labels, posts comments, and closes PRs according to configurable rules.
 
-Responsible for PR merging in [rucio/ruciobot](https://github.com/rucio/ruciobot/): [Mayank Sharma](https://github.com/maany)
+Responsible for PR merging in [rucio/ruciobot](https://github.com/rucio/ruciobot/): [Mayank Sharma](https://github.com/maany) and [Rohit Shreenivas](https://github.com/ROHIT1005)
 
 ## Checks
 
